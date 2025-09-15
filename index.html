@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#ff6b6b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Anniversary Card">
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="apple-touch-icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>">
+    <title>Ten Months of Love - Happy Anniversary Priya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Cover Page -->
+        <div class="card-cover" id="cover">
+            <div class="hearts-background">
+                <div class="heart"></div>
+                <div class="heart"></div>
+                <div class="heart"></div>
+                <div class="heart"></div>
+                <div class="heart"></div>
+            </div>
+            <div class="cover-content">
+                <h1 class="title">Ten Months of Love</h1>
+                <div class="subtitle">For My Beautiful Priya</div>
+                <div class="date">💕 Our Anniversary 💕</div>
+                <button class="open-card-btn" onclick="openCard()">Open Your Card</button>
+            </div>
+        </div>
+
+        <!-- Main Card -->
+        <div class="card-main hidden" id="mainCard">
+            <div class="card-header">
+                <h2>My Dearest Priya</h2>
+                <div class="anniversary-badge">10 Months Together</div>
+            </div>
+
+            <div class="poem-container">
+                <div class="poem-verse fade-in" data-delay="500">
+                    <p>Ten months of laughter, ten months of light,</p>
+                    <p>Priya, my compass through every night.</p>
+                    <p>We stumbled, we learned, we held each other tight—</p>
+                    <p>You by my side, my always, my right.</p>
+                </div>
+
+                <div class="poem-verse fade-in" data-delay="1500">
+                    <p>I see when you're hurting, even when you hide,</p>
+                    <p>I feel your soft strength, your gentle pride.</p>
+                    <p>If ever you falter, call me—don't confide</p>
+                    <p>In silence alone; I'll be by your side.</p>
+                </div>
+
+                <div class="poem-verse fade-in" data-delay="2000">
+                    <p>Ten months, my love, from the bottom of me—</p>
+                    <p>I promise forever, together we'll be.</p>
+                    <p>I love you, Priya, endlessly true;</p>
+                    <p>Now and always, I belong to you.</p>
+                </div>
+            </div>
+
+            <div class="love-message fade-in" data-delay="2500">
+                <div class="message-box">
+                    <h3>With All My Love</h3>
+                    <p>Every day with you is a gift, and these ten months have been the most beautiful chapter of my
+                        life. Here's to forever, my love.</p>
+                    <div class="signature">Forever Yours ❤️</div>
+                </div>
+            </div>
+
+            <div class="interactive-elements fade-in" data-delay="3000">
+                <button class="love-btn" onclick="showHearts()">💖 Send Love</button>
+                <button class="music-btn" onclick="toggleMusic()">🎵 Play Our Song</button>
+            </div>
+
+            <audio id="backgroundMusic" loop>
+                <source src="Song/Can I share a little secret_ (1).mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <!-- Floating Hearts Animation -->
+        <div class="floating-hearts" id="floatingHearts"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
